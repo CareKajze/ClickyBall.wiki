@@ -4,6 +4,7 @@ Welcome to the ClickyBall wiki!
 ## Patch Notes:
 ### Bug Fixes
 * Final score is now showing correct number.
+* Background music is no longer restarting.
 
 ### Improvments
 * Changed ball collider radius to 0.855 from 0.85.
