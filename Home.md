@@ -9,5 +9,6 @@ Welcome to the ClickyBall wiki!
 
 ### Improvments
 * Changed ball collider radius to 0.855 from 0.85.
+* Credits updated.
 
 # Version 0.1b Released!
