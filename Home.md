@@ -7,6 +7,7 @@ Welcome to the ClickyBall wiki!
 * Background music is no longer restarting.
 * Volume under options is now working correctly.
 * Ball is now rotating correctly.
+* You can no longer click on the ball after the ball hit the ground.
 
 ### Improvments
 * Changed ball collider radius to 0.855 from 0.85.
