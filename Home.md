@@ -10,8 +10,12 @@ Welcome to the ClickyBall wiki!
 * You can no longer click on the ball after the ball hit the ground.
 
 ### Improvments
-* Changed ball collider radius to 0.855 from 0.85.
+* Changed ball collider radius from 0.85 to 0.855.
 * Credits updated.
 * At the beginning of the game the ball will not drop until you click on it.
+* Changed ground collider on Y axis from 1 to 3.
+* Added new background to level, stadium.
+* Added new ground to level, football field.
+* Added new audio to level, fans cheering.
 
 # Version 0.1b Released!
