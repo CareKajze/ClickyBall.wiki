@@ -1,6 +1,10 @@
 Welcome to the ClickyBall wiki!
 
-# Version 0.2b In Build!
+#Version 0.3b In Build!
+## Patch Notes:
+###
+
+# Version 0.2b Released!
 ## Patch Notes:
 ### Bug Fixes
 * Final score is now showing correct number.
