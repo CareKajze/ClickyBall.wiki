@@ -10,5 +10,6 @@ Welcome to the ClickyBall wiki!
 ### Improvments
 * Changed ball collider radius to 0.855 from 0.85.
 * Credits updated.
+* At the beginning of the game the ball will not drop until you click on it.
 
 # Version 0.1b Released!
