@@ -17,5 +17,6 @@ Welcome to the ClickyBall wiki!
 * Added new background to level, stadium.
 * Added new ground to level, football field.
 * Added new audio to level, fans cheering.
+* Added custom cursor, football boots.
 
 # Version 0.1b Released!
