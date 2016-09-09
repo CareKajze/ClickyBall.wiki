@@ -1,8 +1,6 @@
 Welcome to the ClickyBall wiki!
 
 #Version 0.3b In Build!
-## Patch Notes:
-###
 
 # Version 0.2b Released!
 ## Patch Notes:
