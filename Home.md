@@ -6,6 +6,7 @@ Welcome to the ClickyBall wiki!
 * Final score is now showing correct number.
 * Background music is no longer restarting.
 * Volume under options is now working correctly.
+* Ball is now rotating correctly.
 
 ### Improvments
 * Changed ball collider radius to 0.855 from 0.85.
