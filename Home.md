@@ -4,6 +4,7 @@ Welcome to the ClickyBall wiki!
 ## Patch Notes:
 ### Improvements:
 * Added name of the game to main menu.
+* Added version of the game to options menu.
 
 # Version 0.2b Released!
 ## Patch Notes:
