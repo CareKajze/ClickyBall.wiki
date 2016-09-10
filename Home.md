@@ -1,6 +1,9 @@
 Welcome to the ClickyBall wiki!
 
 #Version 0.3b In Build!
+## Patch Notes:
+### Improvements:
+* Added name of the game to main menu.
 
 # Version 0.2b Released!
 ## Patch Notes:
@@ -11,7 +14,7 @@ Welcome to the ClickyBall wiki!
 * Ball is now rotating correctly.
 * You can no longer click on the ball after the ball hit the ground.
 
-### Improvments
+### Improvements:
 * Changed ball collider radius from 0.85 to 0.855.
 * Credits updated.
 * At the beginning of the game the ball will not drop until you click on it.
