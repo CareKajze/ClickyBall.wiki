@@ -14,6 +14,7 @@ Welcome to the ClickyBall wiki!
 * Added new sound effect when you click on the button.
 * Added Kongregate API.
 * Changed ground collider on Y axis from 3 to 5.
+* Added new scene Change Ball.
 
 # Version 0.2b Released!
 ## Patch Notes:
