@@ -13,6 +13,7 @@ Welcome to the ClickyBall wiki!
 * Added new game over menu background and updated design.
 * Added new sound effect when you click on the button.
 * Added Kongregate API.
+* Changed ground collider on Y axis from 3 to 5.
 
 # Version 0.2b Released!
 ## Patch Notes:
