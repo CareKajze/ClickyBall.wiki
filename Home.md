@@ -11,6 +11,7 @@ Welcome to the ClickyBall wiki!
 * Added new main menu background and updated design.
 * Added new optins menu background and updated design.
 * Added new game over menu background and updated design.
+* Added new sound effect when you click on the button.
 
 # Version 0.2b Released!
 ## Patch Notes:
