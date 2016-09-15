@@ -14,6 +14,9 @@ Welcome to the ClickyBall wiki!
 * Added new sound effect when you click on the button.
 * Changed ground collider on Y axis from 3 to 5.
 * Added new scene Change Ball.
+* Added coins to the game.
+* Now you can buy and equip new balls.
+* Currently equiped ball will be shown in main menu.
 
 # Version 0.2b Released!
 ## Patch Notes:
