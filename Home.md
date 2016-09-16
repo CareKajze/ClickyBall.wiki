@@ -1,6 +1,14 @@
 Welcome to the ClickyBall wiki!
 
-#Version 0.3b In Build!
+#Version 0.4b In Build!
+## Patch Notes:
+### Bug Fixes
+
+
+### Improvements
+
+
+#Version 0.3b Released!
 ## Patch Notes:
 ### Bug Fixes
 * Slider in options should now work correctly.
