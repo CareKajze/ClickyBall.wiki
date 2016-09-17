@@ -1,11 +1,19 @@
 Welcome to the ClickyBall wiki!
 
-#Version 0.4b In Build!
+# Version 0.5b In Build!
+## Patch Notes:
+### Bug Fixes
+
+
+### Improvements
+
+
+# Version 0.4b Released!
 ## Patch Notes:
 ### Improvements
 * Implemented Kongregate API
 
-#Version 0.3b Released!
+# Version 0.3b Released!
 ## Patch Notes:
 ### Bug Fixes
 * Slider in options should now work correctly.
