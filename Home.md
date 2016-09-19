@@ -6,6 +6,7 @@ Welcome to the ClickyBall wiki!
 * Score is now correctly applied in statistics.
 * Ball radius has been changed, ball should now be hit correctly.
 * Audio manager should now be correctly destroyed when entering MainLevel.
+* Coins are now working correctly.
 
 ### Improvements
 * Game default resolution is now 800x600.
