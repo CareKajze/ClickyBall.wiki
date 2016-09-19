@@ -8,6 +8,8 @@ Welcome to the ClickyBall wiki!
 ### Improvements
 * Game default resolution is now 800x600
 * Redesigned all scenes for default resolution
+* Fixed Kongregate API
+* Game is now uploaded on Kongregate as preview version
 
 # Version 0.4b Released!
 ## Patch Notes:
