@@ -6,7 +6,8 @@ Welcome to the ClickyBall wiki!
 * Score is now correctly applied in statistics.
 
 ### Improvements
-
+* Game default resolution is now 800x600
+* Redesigned all scenes for default resolution
 
 # Version 0.4b Released!
 ## Patch Notes:
