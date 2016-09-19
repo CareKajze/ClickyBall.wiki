@@ -13,7 +13,7 @@ Welcome to the ClickyBall wiki!
 * Fixed Kongregate API.
 * Game is now uploaded on Kongregate as preview version.
 * Changed Ball radius from 0.855 to 1.
-* Game has been optimizied a little.
+* Minor optimizations.
 
 # Version 0.4b Released!
 ## Patch Notes:
