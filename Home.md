@@ -3,7 +3,7 @@ Welcome to the ClickyBall wiki!
 # Version 0.5b In Build!
 ## Patch Notes:
 ### Bug Fixes
-
+* Score is now correctly applied in statistics.
 
 ### Improvements
 
