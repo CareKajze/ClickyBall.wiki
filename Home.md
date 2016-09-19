@@ -5,6 +5,7 @@ Welcome to the ClickyBall wiki!
 ### Bug Fixes
 * Score is now correctly applied in statistics.
 * Ball radius has been changed, ball should now be hit correctly.
+* Audio manager should now be correctly destroyed when entering MainLevel.
 
 ### Improvements
 * Game default resolution is now 800x600.
@@ -12,6 +13,7 @@ Welcome to the ClickyBall wiki!
 * Fixed Kongregate API.
 * Game is now uploaded on Kongregate as preview version.
 * Changed Ball radius from 0.855 to 1.
+* Game has been optimizied a little.
 
 # Version 0.4b Released!
 ## Patch Notes:
