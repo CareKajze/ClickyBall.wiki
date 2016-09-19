@@ -4,17 +4,19 @@ Welcome to the ClickyBall wiki!
 ## Patch Notes:
 ### Bug Fixes
 * Score is now correctly applied in statistics.
+* Ball radius has been changed, ball should now be hit correctly.
 
 ### Improvements
-* Game default resolution is now 800x600
-* Redesigned all scenes for default resolution
-* Fixed Kongregate API
-* Game is now uploaded on Kongregate as preview version
+* Game default resolution is now 800x600.
+* Redesigned all scenes for default resolution.
+* Fixed Kongregate API.
+* Game is now uploaded on Kongregate as preview version.
+* Changed Ball radius from 0.855 to 1.
 
 # Version 0.4b Released!
 ## Patch Notes:
 ### Improvements
-* Implemented Kongregate API
+* Implemented Kongregate API.
 
 # Version 0.3b Released!
 ## Patch Notes:
