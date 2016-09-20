@@ -15,6 +15,7 @@ Welcome to the ClickyBall wiki!
 * Game is now uploaded on Kongregate as preview version.
 * Changed Ball radius from 0.855 to 1.
 * Minor optimizations.
+* Added ball statistics for retrieving which balls you own.
 
 # Version 0.4b Released!
 ## Patch Notes:
