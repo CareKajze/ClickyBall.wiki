@@ -9,11 +9,15 @@ Welcome to the ClickyBall wiki!
 * Coins are now working correctly.
 
 ### Improvements
-* Added Black Red Ball
-* Added Silver Gold Ball
-* Added Pink Power Ball
+* Added Black Red Ball.
+* Added Silver Gold Ball.
+* Added Pink Power Ball.
 * Added ball specifics:
- * White Black Ball - No Specifics
+ * White Black Ball - No Specifics.
+ * White Red Ball - all previous + Coins are spawned 3 seconds faster.
+ * Black Red Ball - all previous + Coins do not get destroyed.
+ * Silver Gold Ball - all previous + Coins collected count as two.
+ * Pink Power Ball - all previous + Coins are now pink colour.
 * Game default resolution is now 800x600.
 * Redesigned all scenes for default resolution.
 * Fixed Kongregate API.
