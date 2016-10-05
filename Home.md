@@ -9,6 +9,11 @@ Welcome to the ClickyBall wiki!
 * Coins are now working correctly.
 
 ### Improvements
+* Added Black Red Ball
+* Added Silver Gold Ball
+* Added Pink Power Ball
+* Added ball specifics:
+ * White Black Ball - No Specifics
 * Game default resolution is now 800x600.
 * Redesigned all scenes for default resolution.
 * Fixed Kongregate API.
