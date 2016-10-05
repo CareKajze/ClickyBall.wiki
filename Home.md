@@ -1,6 +1,8 @@
 Welcome to the ClickyBall wiki!
+# Version 1.0
+## Patch Notes:
 
-# Version 0.5b In Build!
+# Version 0.5b Released!
 ## Patch Notes:
 ### Bug Fixes
 * Score is now correctly applied in statistics.
