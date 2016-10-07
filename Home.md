@@ -3,6 +3,7 @@ Welcome to the ClickyBall wiki!
 ## Patch Notes:
 ### Improvements
 * COST in buy panel, equip panel has been moved down a little.
+* Error: "You already have equiped this ball." is now in the middle of panel.
 
 # Version 0.5b Released!
 ## Patch Notes:
