@@ -1,6 +1,8 @@
 Welcome to the ClickyBall wiki!
 # Version 1.0
 ## Patch Notes:
+### Improvements
+* COST in buy panel, equip panel has been moved down a little.
 
 # Version 0.5b Released!
 ## Patch Notes:
