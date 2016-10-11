@@ -1,5 +1,5 @@
 Welcome to the ClickyBall wiki!
-# Version 1.0
+# Version 1.0 Released!
 ## Patch Notes:
 ### Improvements
 * Updated Credits scene.
